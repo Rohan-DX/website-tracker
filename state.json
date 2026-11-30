@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-11-30T10:42:30.007244",
-  "daily_summary_sent_date": "2026-11-29",
+  "last_run": "2026-11-30T23:49:12.007912",
+  "daily_summary_sent_date": "2026-11-30",
   "seen_notifications": {
     "9cd918b7d890bbfb262f12ce08f0d018b0cbacf61ee099e1b48c5e4aadda8b41": {
       "title": "Public Notice regarding the release of Admit Card for the UGC-NET June 2026 examination",
@@ -7638,6 +7638,118 @@
       "timestamp": "2026-11-27T14:16:50.818849",
       "site_id": "ugc_net_notices",
       "sent_in_summary": true
+    },
+    "e40874295c049e8859c44126e4891e28217f1d263058e6fb77d34ac131dfcde5": {
+      "title": "Assistant Professor in General Surgery - Medical Education (Cat.No.193/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-193-2026.pdf",
+      "timestamp": "2026-11-30T23:47:29.370065",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "babba12928a50d245b461794e347feb9c58b448687fb7533d841f5d8f5122bf4": {
+      "title": "Assistant Professor in Orthopaedics - Medical Education (Cat.No.194/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-194-2026.pdf",
+      "timestamp": "2026-11-30T23:47:35.243771",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "b9baec6ab7820080daa4c5be527a7f4bb3f1f8e63140b78446dda38b86fa4136": {
+      "title": "Public Prosecutor - Kerala State Legal Advisers (Vigilance and Anti - Corruption Bureau) Service (Cat.No.195/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-195-2026.pdf",
+      "timestamp": "2026-11-30T23:47:41.118523",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "c002dd58d54edfa8ac535690759fd76e1ff0475e87ffefa08e5b7d52e8350422": {
+      "title": "Fire and Rescue Officer (Driver)(Trainee) - Fire and Rescue Services (Cat.No.196/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf",
+      "timestamp": "2026-11-30T23:47:49.778610",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "01a7b0001aaef43cfde155f458e59eeac886f4ab9f29b524efb16e49a72d4de2": {
+      "title": "Fitter Grade II - Kerala State Water Transport (Cat.No.197/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-197-2026.pdf",
+      "timestamp": "2026-11-30T23:47:55.253775",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "9db68fda0c4960fbcff7ca896e2515f71585d0df7f0117bbda0d0d747baa71e2": {
+      "title": "Dredger Cleaner - Irrigation (Cat.No.198/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-198-2026.pdf",
+      "timestamp": "2026-11-30T23:47:59.690909",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "363be5648c98f6ff837756e9b81b84bcd2a105cde9a93f79d08b563cff273d0f": {
+      "title": "Fitter (SKB) - Travancore Sugars & Chemicals Limited (Cat.No.199/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-199-2026.pdf",
+      "timestamp": "2026-11-30T23:48:07.669702",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "08fb85ab66bdbd9e33531d08c3bb80c10d7da6f4ce4efe2fd36d12489caa1949": {
+      "title": "Welder - Travancore Sugars & Chemicals Limited (Cat.No.200/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-200-2026.pdf",
+      "timestamp": "2026-11-30T23:48:18.407678",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "834986e84d0edbd5e6d6de5b21390abd3446cbdd4e073d3d56d55c084f854e45": {
+      "title": "Electrician Gr II - Kerala Ceramics Limited (Cat.No.201/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-201-26.pdf",
+      "timestamp": "2026-11-30T23:48:23.465077",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "1595ac057ad09e46acead81a1490f14d4b6c9bdca23df5364b65a2ecaf46f38a": {
+      "title": "Assistant Professor in Arabic (I NCA-SC) - Kerala Collegiate Education Department (Cat.No.202/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-202-26.pdf",
+      "timestamp": "2026-11-30T23:48:33.162628",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "19f4adf3a5dd0d4df4157aa4579174b9827b3834897efd17671bd296e11f4720": {
+      "title": "Veterinary Surgeon Grade II (I NCA-SCCC) - Animal Husbandry (Cat.No.203/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-203-26.pdf",
+      "timestamp": "2026-11-30T23:48:38.726342",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "75757f76896f8f480ebc6e3a38e89d46dec610306cee02a5aef54371bf365aaa": {
+      "title": "Caretaker (Male) (I NCA-LC/AI) - Women and Child Development (Cat.No.204/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-204-26.pdf",
+      "timestamp": "2026-11-30T23:48:43.346557",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "3f1fcc50cf7ecc36ec9d172089a73a4d6bcc4e218bfef2d1be4c70958708b894": {
+      "title": "Peon/Watchman (II NCA-E/T/B/ST/OBC/M/D/V/LC/AI)- Kerala State Financial Enterprises Limited (Cat.No.205-211/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-205-211-26.pdf",
+      "timestamp": "2026-11-30T23:48:51.530814",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "eaee82c2bd92b4024080cc42f6a462cfbb04f015459a3a296b0044dfcfd1f599": {
+      "title": "Pharmacist Gr-II (Homoeo) (IV NCA-ST) - Homoeopathy (Cat.No.212/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-212-26.pdf",
+      "timestamp": "2026-11-30T23:48:56.248947",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "dfeb94e0bab533c5bf928d287433bee1094628548f39e6f97cd38ee4b0f83ca9": {
+      "title": "Pharmacist Grade-II (Ayurveda) (I NCA-LC/AI/V) - ISM/IMS/Ayurveda Colleges (Cat.No.213 &214/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-213%26214-26.pdf",
+      "timestamp": "2026-11-30T23:49:00.949289",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
+    },
+    "8eb52b865d20477bb485ccbf2e85825bfe1ac42869018c84acd3be30ebe45791": {
+      "title": "Beat Forest Officer (I NCA-SC/ST/M/HN/E/B/T/V) - Forest and Wildlife (Cat.No.215 &220/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf",
+      "timestamp": "2026-11-30T23:49:06.284627",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": true
     }
   },
   "pending_summary_notifications": [],
@@ -7859,7 +7971,8 @@
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae4823dd3004a38c60c135c": "2026-11-02T09:11:08.672753",
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae2d663e43b94675c0e9e4c": "2026-11-02T09:11:10.101675",
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae2d4a3a1e36c06430784ce": "2026-11-02T09:11:11.159067",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026": "2026-11-30T10:39:01.118309"
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026": "2026-11-30T23:44:02.711632",
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026": "2026-11-30T23:44:01.316247"
   },
   "scraper_health": {
     "ugc_net_notices": {
@@ -7867,8 +7980,8 @@
       "last_fail_reason": null
     },
     "hse_kerala": {
-      "fail_count": 96,
-      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x73fdb8a3f610>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
+      "fail_count": 97,
+      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x76212ec35c10>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
     },
     "kpsc_notifications": {
       "fail_count": 0,
