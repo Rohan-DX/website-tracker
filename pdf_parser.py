@@ -169,42 +169,51 @@ def parse_kpsc_pdf(pdf_path, pdf_url=None, notification_url=None):
     if cat_match:
         data["category_number"] = cat_match.group(1).strip()
 
-    # 2. Department
-    dept_match = re.search(r"\bDepartment\s*:\s*([^\n\r]+)", text, re.IGNORECASE)
-    if not dept_match:
-        # try search with numbers
-        dept_match = re.search(r"\b\d+\.?\s*Department\s*:\s*([^\n\r]+)", text, re.IGNORECASE)
+    # 2. Department / Firm / Company / Corporation
+    dept_match = re.search(r"\b(?:\d+\.?\s*)?(?:Department|Name of (?:Firm|Company|Corporation|Board)|Firm|Company|Corporation)\s*[:-]+\s*([^\n\r]+)", text, re.IGNORECASE)
     if dept_match:
         data["department"] = dept_match.group(1).strip()
 
     # 3. Post Name
-    post_match = re.search(r"\b(?:Name of\s+)?Post\s*:\s*([^\n\r]+)", text, re.IGNORECASE)
-    if not post_match:
-        post_match = re.search(r"\b\d+\.?\s*(?:Name of\s+)?Post\s*:\s*([^\n\r]+)", text, re.IGNORECASE)
+    post_match = re.search(r"\b(?:\d+\.?\s*)?(?:Name of\s+)?Post\s*[:-]+\s*([^\n\r]+)", text, re.IGNORECASE)
     if post_match:
         data["post_name"] = post_match.group(1).strip()
 
     # 4. Pay Scale
-    pay_match = re.search(r"\b(?:Scale of\s+)?pay\s*:\s*([^\n\r]+)", text, re.IGNORECASE)
-    if not pay_match:
-        pay_match = re.search(r"\b\d+\.?\s*(?:Scale of\s+)?pay\s*:\s*([^\n\r]+)", text, re.IGNORECASE)
+    pay_match = re.search(r"\b(?:\d+\.?\s*)?(?:Scale of\s+)?pay\s*[:-]+\s*([^\n\r]+)", text, re.IGNORECASE)
     if pay_match:
         data["pay_scale"] = pay_match.group(1).strip()
 
-    # 5. Age Limit (capture until next numbered item or Note)
-    age_match = re.search(r"\b\d*\.?\s*Age\s*limit\s*:\s*(.*?)(?=\r?\n\s*\d+\.\s*|\r?\n\s*Note:)", text, re.IGNORECASE | re.DOTALL)
+    # 5. Age Limit (capture until next section heading or Note)
+    age_match = re.search(
+        r"\b\d+\.?\s*Age(?:\s*limit)?\s*(?:[:\-–]+\s*|\s+)(.*?)(?=\r?\n\s*\d+\.?\s*Qualifications?\b|\r?\n\s*Note\s*[:-])",
+        text,
+        re.IGNORECASE | re.DOTALL,
+    )
+    if not age_match:
+        age_match = re.search(
+            r"\b\d*\.?\s*Age(?:\s*limit)?\s*[:-]+\s*(.*?)(?=\r?\n\s*\d+\.?\s*[A-Za-z]|\r?\n\s*Note\s*[:-])",
+            text,
+            re.IGNORECASE | re.DOTALL,
+        )
     if age_match:
-        data["age_limit"] = age_match.group(1).strip().replace('\n', ' ')
+        data["age_limit"] = re.sub(r"\s+", " ", age_match.group(1)).strip()
 
-    # 6. Qualifications (capture until next numbered item)
-    qual_match = re.search(r"\b\d*\.?\s*Qualifications\s*:\s*(.*?)(?=\r?\n\s*\d+\.\s*|\r?\n\s*Mode of submitting)", text, re.IGNORECASE | re.DOTALL)
+    # 6. Qualifications (capture until next main section like Mode of submitting / 8.)
+    qual_match = re.search(
+        r"\b\d+\.?\s*Qualifications?\s*(?:[:\-–]+\s*|\s+)(.*?)(?=\r?\n\s*\d*\.?\s*Mode of submitting|\r?\n\s*(?:8|9|10)\.?\s+[A-Z])",
+        text,
+        re.IGNORECASE | re.DOTALL,
+    )
     if qual_match:
-        data["qualification"] = qual_match.group(1).strip().replace('\n', ' ')
+        data["qualification"] = re.sub(r"\s+", " ", qual_match.group(1)).strip()
 
     # 7. Last Date
-    last_match = re.search(r"\bLast\s*date\s*for\s*receipt\s*of\s*applications:-?\s*([^\n\r]+)", text, re.IGNORECASE)
-    if not last_match:
-        last_match = re.search(r"\b\d+\.?\s*Last\s*date\s*for\s*receipt\s*of\s*applications:-?\s*([^\n\r]+)", text, re.IGNORECASE)
+    last_match = re.search(
+        r"\b(?:\d+\.?\s*)?Last\s*date\s*(?:for|of)\s*(?:receipt|submission)\s*of\s*applications?\s*[:-]+\s*([^\n\r]+)",
+        text,
+        re.IGNORECASE,
+    )
     if last_match:
         data["last_date"] = last_match.group(1).strip()
 

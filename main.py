@@ -572,13 +572,16 @@ def main():
                 # Format Telegram Notification
                 message_text = ""
                 if site_type == "kpsc_notifications":
-                    # Merge item details
+                    # Merge item details, keeping fallback title/last_date when PDF parsing returns N/A
                     kpsc_data = {
                         "post_name": title,
                         "pdf_url": pdf_url,
-                        "notification_url": item.get("notification_url")
+                        "notification_url": item.get("notification_url"),
+                        "last_date": item.get("last_date") or "N/A",
                     }
-                    kpsc_data.update(parsed_details)
+                    for k, v in parsed_details.items():
+                        if v and v != "N/A":
+                            kpsc_data[k] = v
                     message_text = bot.format_kpsc_message(kpsc_data)
                 elif site_type == "ugc_net":
                     ugc_data = {
