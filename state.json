@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T10:47:33.320503",
+  "last_run": "2026-12-23T17:41:27.427433",
   "daily_summary_sent_date": "2026-12-22",
   "seen_notifications": {
     "9cd918b7d890bbfb262f12ce08f0d018b0cbacf61ee099e1b48c5e4aadda8b41": {
@@ -7988,9 +7988,18 @@
       "timestamp": "2026-12-19T11:05:16.547559",
       "site_id": "ugc_net_notices",
       "sent_in_summary": true
+    },
+    "69c8263b260d08828c5eacb39cc8e9b430b2d5077fd6ffaca60ff2e9a19b66cb": {
+      "title": "Subject-wise attendance in UGC-NET December 2026 Examination-reg.",
+      "link": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612234558451.pdf",
+      "timestamp": "2026-12-23T17:41:15.713605",
+      "site_id": "ugc_net_notices",
+      "sent_in_summary": false
     }
   },
-  "pending_summary_notifications": [],
+  "pending_summary_notifications": [
+    "69c8263b260d08828c5eacb39cc8e9b430b2d5077fd6ffaca60ff2e9a19b66cb"
+  ],
   "processed_subpages": {
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30052026": "2026-07-31T07:39:30.626727",
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6a32885766224a48870fad84": "2026-06-17T13:47:00.085035",
@@ -8210,8 +8219,8 @@
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae2d663e43b94675c0e9e4c": "2026-11-02T09:11:10.101675",
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae2d4a3a1e36c06430784ce": "2026-11-02T09:11:11.159067",
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026": "2026-12-17T02:51:38.671110",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026": "2026-12-23T10:44:08.173684",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026": "2026-12-23T10:44:06.059896"
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026": "2026-12-23T17:37:50.655857",
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026": "2026-12-23T17:37:48.917841"
   },
   "scraper_health": {
     "ugc_net_notices": {
@@ -8219,8 +8228,8 @@
       "last_fail_reason": null
     },
     "hse_kerala": {
-      "fail_count": 158,
-      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x7faeb0215610>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
+      "fail_count": 159,
+      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x7f1fa02d4810>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
     },
     "kpsc_notifications": {
       "fail_count": 0,
