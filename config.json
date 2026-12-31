@@ -17,7 +17,9 @@
       "url": "https://www.keralapsc.gov.in/notifications",
       "type": "kpsc_notifications",
       "enabled": true,
-      "pdf_download": true
+      "pdf_download": true,
+      "request_timeout_seconds": 35,
+      "max_retries": 4
     },
     {
       "id": "ugc_net_notices",

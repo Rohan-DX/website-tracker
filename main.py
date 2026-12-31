@@ -616,13 +616,14 @@ def main():
                         message_text += f'<h4>🔗 Link</h4>\n📥 <a href="{escaped_link}">View Link</a>'
 
                 # Safety Breaker: avoid flooding Telegram if an abnormal number of notifications appear at once
-                if site_alerts_sent >= 30:
-                    if site_alerts_sent == 30:
+                max_site_alerts = 75
+                if site_alerts_sent >= max_site_alerts:
+                    if site_alerts_sent == max_site_alerts:
                         from telegram_bot import escape_html
                         warning_msg = (
                             f"⚠️ <b>NOTIFICATION FLOOD SAFETY ACTIVATED</b>\n\n"
                             f"Site: <code>{escape_html(site['name'])}</code>\n"
-                            f"Detected over 30 new notifications in a single run. Individual messaging paused to protect your inbox from spam. "
+                            f"Detected over {max_site_alerts} new notifications in a single run. Individual messaging paused to protect your inbox from spam. "
                             f"Remaining items have been marked as seen and recorded to CSV."
                         )
                         bot.send_message(warning_msg)
