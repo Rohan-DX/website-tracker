@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-01T02:04:48.096874",
+  "last_run": "2027-01-01T09:57:00.380732",
   "daily_summary_sent_date": "2026-12-31",
   "seen_notifications": {
     "9cd918b7d890bbfb262f12ce08f0d018b0cbacf61ee099e1b48c5e4aadda8b41": {
@@ -8044,9 +8044,234 @@
       "timestamp": "2026-12-31T17:18:50.860306",
       "site_id": "kpsc_notifications",
       "sent_in_summary": true
+    },
+    "038c0b974ec94467945eb42354471362143ff5de54b5e7faf957ac09f03fdf08": {
+      "title": "Factory Inspector (Woman) - Factories and Boilers (Cat.No.261/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-261-26.pdf",
+      "timestamp": "2027-01-01T09:54:24.563504",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "8c00e3efede63162a15a86730658e2a7d8e70fefb36977cfeed5d7c3e82683b6": {
+      "title": "Assistant Editor - Archaeology (Cat.No.262/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-262-26.pdf",
+      "timestamp": "2027-01-01T09:54:29.980791",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "10d48489053380d515ea00e07c49e46651defe92e6b341818af79a8661965665": {
+      "title": "Radiographer Gr.II - Insurance Medical Services (Cat.No.263/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-263-26.pdf",
+      "timestamp": "2027-01-01T09:54:35.370787",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "b170490558b8a6d686c64c6503133ab708bfd9a07e8073b84468b538002ee5a0": {
+      "title": "Overseer/Draftsman (Mechanical) Grade-II - Irrigation (Cat.No.264/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-264-26.pdf",
+      "timestamp": "2027-01-01T09:54:40.780480",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "fc6c2eb4b3637b4288a9b8cad56ec96224a50494813c408867fcf58b77109ba6": {
+      "title": "Woman Police Constable - Kerala Police (Women Police Battalion) (Cat.No.265/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-265-26.pdf",
+      "timestamp": "2027-01-01T09:54:46.011440",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "d63774decae39ba4dffb5b2b067a795a11597fa6da5dffdf725a17bef209b6b1": {
+      "title": "Fire & Rescue Officer (Trainee) - Fire and Rescue Services (Cat.No.266/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-266-26.pdf",
+      "timestamp": "2027-01-01T09:54:51.670403",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "ebce41f508b3bf009e166fc0fca7ccfcc23b1d9eee8dad081f316c448967ed50": {
+      "title": "Rehabilitation Technician Gr.II - Health Services (Cat.No.267/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-267-26.pdf",
+      "timestamp": "2027-01-01T09:54:57.617612",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "338f55c47bc1b148385b967fd2aedb893430627c9542098d94ec8af3eeafae3d": {
+      "title": "Boat Master - Kerala State Water Transport (Cat.No.268/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-268-26.pdf",
+      "timestamp": "2027-01-01T09:55:02.813093",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "8b47ea5c883e60fa3cc0ad4ae433155ddce74c4e50d1c107f7740478856cd8b0": {
+      "title": "Accountant/Cashier - Kerala Tourism Development Corporation Limited (Cat.No.269/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-269-26.pdf",
+      "timestamp": "2027-01-01T09:55:08.573332",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "c917a3ae5464ed66a7099f23e6c7b208ec4451d773ffc6680b6ad32b1759e905": {
+      "title": "Accountant/Cashier (By transfer) (BY TRANSFER) - Kerala Tourism Development Corporation Limited (Cat.No.270/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-270-26.pdf",
+      "timestamp": "2027-01-01T09:55:13.899475",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "440703bedc3ea23dad9c0d290bc7e839a2013c2acdb34643a67764dd25633169": {
+      "title": "Turner - Kerala State Water Transport (Cat.No.271/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-271-26.pdf",
+      "timestamp": "2027-01-01T09:55:19.341861",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "6000397083a3e7c39224cef5e2bb111995ec28afdcc42859df65f7f810ce64ba": {
+      "title": "Assistant Manager (Electrical - Travancore Titanium Products Limited (Cat.No.272/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-272-26.pdf",
+      "timestamp": "2027-01-01T09:55:24.450377",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "b26dcfbda79eed8ba0fe40501a6b95309961302e8c7810e81c3697113bec1af6": {
+      "title": "Laboratory Assistant - Pharmaceutical Corporation (IM) Kerala Limited (Cat.No.273/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-273-26.pdf",
+      "timestamp": "2027-01-01T09:55:29.608371",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "f0399cad3392267967b1e87705b4287e4d6c6a3946f746d97cbab704fe0670eb": {
+      "title": "Turner Cum Plumber - Travancore Sugars & Chemicals Limited (Cat.No.274/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-274-26.pdf",
+      "timestamp": "2027-01-01T09:55:35.393857",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "869bbb2611855f299bc17415df74e57dbccc991d5ed6d6d2ef7207f39c9f522c": {
+      "title": "Nurse Gr.II (Ayurveda) - Ayurveda Medical Education (Cat.No.275/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-275-26.pdf",
+      "timestamp": "2027-01-01T09:55:41.162247",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "193f0339cb91f42c1d6657daaf73e472088dd60c35dd5cdd6a10bf68a67009e5": {
+      "title": "Lascar Gr.II / Gate Keeper Gr.II - Printing (Cat.No.276/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-276-26.pdf",
+      "timestamp": "2027-01-01T09:55:46.587422",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "e9fbe2025f806a6fc78b014aec54d9e1ea43e855f26c1b8e5c2d3368e590d92e": {
+      "title": "Assistant Manager (Estate) (SR for SC/ST) - Oil Palm India Limited (Cat.No.277/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-277-26.pdf",
+      "timestamp": "2027-01-01T09:55:51.779742",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "dcc45b14eb44e9e9bf28e75d2b9e9b93db844d491df50c55c22c71c209719b87": {
+      "title": "Women Police Constable (Women Police Battalion) (SR from ST only) - Police (Cat.No.278/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-278-26.pdf",
+      "timestamp": "2027-01-01T09:55:57.433474",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "d969061b7cbfbb06e091596d6a307d40e7c2b930f9d8e383f890a3a4b907051b": {
+      "title": "Assistant Professor in Emergency Medicine - Medical Education (Cat.No.279/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-279-26.pdf",
+      "timestamp": "2027-01-01T09:56:04.827617",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "58e5318457a52aecc4c204532285254e11491d93c34aefe61cb437266eb2ef88": {
+      "title": "Assistant Professor in Urdu (VIII NCA-SC) - Kerala Collegiate Education (Cat.No.280/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-280-26.pdf",
+      "timestamp": "2027-01-01T09:56:10.318314",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "8aa056f6ec4cb1503905d50b1d4567d081e67c459c663181d1e5a12670057f1b": {
+      "title": "ssistant Professor in Radiotherapy (I NCA-LC/AI & Viswakarma) - Medical Education (Cat.No.281&282/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-281%26282-26.pdf",
+      "timestamp": "2027-01-01T09:56:15.869029",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "257ef3d2328461cb5f36e3900c4e2d80f91d0c114e1aff2dcae778bc427cd476": {
+      "title": "Clinical Psychologist (II NCA-SIUCN) - Health Services (Cat.No.283/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-283-26.pdf",
+      "timestamp": "2027-01-01T09:56:21.302295",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "084e8c275711d3af3edfc40fb07b614bd9b3d7a63040c48428bf61ea7e6fc463": {
+      "title": "Workshop Instructor/Instructor Gr.II /Demonstrator etc in Electrical Engineering (I NCA-V)-Technical Education (Cat.No.284/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-284-26.pdf",
+      "timestamp": "2027-01-01T09:56:26.721245",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "d76aec7defaf681e9ed748dcbddb3a84ce7cdbe10d62b44f4e0f1059b90056a3": {
+      "title": "Blood Bank Technician (II NCA-OBC) - Health Services Department (Cat.No.285/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-285-26.pdf",
+      "timestamp": "2027-01-01T09:56:31.821314",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "a55c303409240944f3faf35a3c6f57dbdbfe32ea340154fed8d4ed5096c9e4b8": {
+      "title": "Police Constable (Mounted Police) (I NCA-Muslim) - Kerala Police (Mounted Police Unit) (Cat.No.286/2026)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-286-26.pdf",
+      "timestamp": "2027-01-01T09:56:36.973698",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "7c548eaf840f9740660804a4ce76118e4945db351e2637e84b0b25539eb8237b": {
+      "title": "Driver Cum Office Attendant(Mdm. ,Heavy passanger/Goods vehichle)(I NCA-LC/AI)-State Farming Corp. of Kerala Ltd.(Cat.No.287/26)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-287-26.pdf",
+      "timestamp": "2027-01-01T09:56:43.363607",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "56a12abc6be599a2767bede329fe4b429cc0ee9aef9c4d87e96f145ae97fcde3": {
+      "title": "Caulker (I NCA-Muslim) - Kerala State Water Transport (Cat.No.288/26)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-288-26.pdf",
+      "timestamp": "2027-01-01T09:56:49.267542",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
+    },
+    "c82a2d07af5fcba1caadb6ee1d1263c9b01784697567cfa9e40d219b7c63d6f2": {
+      "title": "Assistant Manager (I NCA-SC/Muslim/LC/AI/V) - PART-II (SOCIETY CATEGORY) (Cat.No.289-292/26)",
+      "link": "http://www.keralapsc.gov.in/sites/default/files/2027-01/noti-289-292-26.pdf",
+      "timestamp": "2027-01-01T09:56:54.784798",
+      "site_id": "kpsc_notifications",
+      "sent_in_summary": false
     }
   },
-  "pending_summary_notifications": [],
+  "pending_summary_notifications": [
+    "038c0b974ec94467945eb42354471362143ff5de54b5e7faf957ac09f03fdf08",
+    "8c00e3efede63162a15a86730658e2a7d8e70fefb36977cfeed5d7c3e82683b6",
+    "10d48489053380d515ea00e07c49e46651defe92e6b341818af79a8661965665",
+    "b170490558b8a6d686c64c6503133ab708bfd9a07e8073b84468b538002ee5a0",
+    "fc6c2eb4b3637b4288a9b8cad56ec96224a50494813c408867fcf58b77109ba6",
+    "d63774decae39ba4dffb5b2b067a795a11597fa6da5dffdf725a17bef209b6b1",
+    "ebce41f508b3bf009e166fc0fca7ccfcc23b1d9eee8dad081f316c448967ed50",
+    "338f55c47bc1b148385b967fd2aedb893430627c9542098d94ec8af3eeafae3d",
+    "8b47ea5c883e60fa3cc0ad4ae433155ddce74c4e50d1c107f7740478856cd8b0",
+    "c917a3ae5464ed66a7099f23e6c7b208ec4451d773ffc6680b6ad32b1759e905",
+    "440703bedc3ea23dad9c0d290bc7e839a2013c2acdb34643a67764dd25633169",
+    "6000397083a3e7c39224cef5e2bb111995ec28afdcc42859df65f7f810ce64ba",
+    "b26dcfbda79eed8ba0fe40501a6b95309961302e8c7810e81c3697113bec1af6",
+    "f0399cad3392267967b1e87705b4287e4d6c6a3946f746d97cbab704fe0670eb",
+    "869bbb2611855f299bc17415df74e57dbccc991d5ed6d6d2ef7207f39c9f522c",
+    "193f0339cb91f42c1d6657daaf73e472088dd60c35dd5cdd6a10bf68a67009e5",
+    "e9fbe2025f806a6fc78b014aec54d9e1ea43e855f26c1b8e5c2d3368e590d92e",
+    "dcc45b14eb44e9e9bf28e75d2b9e9b93db844d491df50c55c22c71c209719b87",
+    "d969061b7cbfbb06e091596d6a307d40e7c2b930f9d8e383f890a3a4b907051b",
+    "58e5318457a52aecc4c204532285254e11491d93c34aefe61cb437266eb2ef88",
+    "8aa056f6ec4cb1503905d50b1d4567d081e67c459c663181d1e5a12670057f1b",
+    "257ef3d2328461cb5f36e3900c4e2d80f91d0c114e1aff2dcae778bc427cd476",
+    "084e8c275711d3af3edfc40fb07b614bd9b3d7a63040c48428bf61ea7e6fc463",
+    "d76aec7defaf681e9ed748dcbddb3a84ce7cdbe10d62b44f4e0f1059b90056a3",
+    "a55c303409240944f3faf35a3c6f57dbdbfe32ea340154fed8d4ed5096c9e4b8",
+    "7c548eaf840f9740660804a4ce76118e4945db351e2637e84b0b25539eb8237b",
+    "56a12abc6be599a2767bede329fe4b429cc0ee9aef9c4d87e96f145ae97fcde3",
+    "c82a2d07af5fcba1caadb6ee1d1263c9b01784697567cfa9e40d219b7c63d6f2"
+  ],
   "processed_subpages": {
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30052026": "2026-07-31T07:39:30.626727",
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6a32885766224a48870fad84": "2026-06-17T13:47:00.085035",
@@ -8267,8 +8492,8 @@
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae2d4a3a1e36c06430784ce": "2026-11-02T09:11:11.159067",
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026": "2026-12-17T02:51:38.671110",
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026": "2026-12-31T06:30:41.259509",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026": "2027-01-01T02:01:22.903292",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30122026": "2027-01-01T02:01:21.146821"
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026": "2027-01-01T09:50:56.836275",
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30122026": "2027-01-01T09:50:55.849112"
   },
   "scraper_health": {
     "ugc_net_notices": {
@@ -8276,8 +8501,8 @@
       "last_fail_reason": null
     },
     "hse_kerala": {
-      "fail_count": 193,
-      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x7fb437f09590>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
+      "fail_count": 194,
+      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x7f2715689150>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
     },
     "kpsc_notifications": {
       "fail_count": 0,
