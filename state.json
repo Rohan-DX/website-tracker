@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-01T23:47:38.503140",
+  "last_run": "2027-01-02T03:47:33.480340",
   "daily_summary_sent_date": "2027-01-01",
   "seen_notifications": {
     "9cd918b7d890bbfb262f12ce08f0d018b0cbacf61ee099e1b48c5e4aadda8b41": {
@@ -8547,8 +8547,8 @@
     "https://www.hseportal.kerala.gov.in/hse/public/icp/view/6ae2d4a3a1e36c06430784ce": "2026-11-02T09:11:11.159067",
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16112026": "2026-12-17T02:51:38.671110",
     "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026": "2026-12-31T06:30:41.259509",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026": "2027-01-01T23:44:11.235889",
-    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30122026": "2027-01-01T23:44:09.817555"
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-16122026": "2027-01-02T03:44:05.946847",
+    "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30122026": "2027-01-02T03:44:04.973005"
   },
   "scraper_health": {
     "ugc_net_notices": {
@@ -8556,8 +8556,8 @@
       "last_fail_reason": null
     },
     "hse_kerala": {
-      "fail_count": 196,
-      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x7fe742f16090>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
+      "fail_count": 197,
+      "last_fail_reason": "HTTPSConnectionPool(host='www.hseportal.kerala.gov.in', port=443): Max retries exceeded with url: /hse/public/icp/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hseportal.kerala.gov.in', port=443) at 0x7fefc59eb010>, 'Connection to www.hseportal.kerala.gov.in timed out. (connect timeout=45)'))"
     },
     "kpsc_notifications": {
       "fail_count": 0,
